@@ -13,4 +13,9 @@ PR_ZCALC_SYMBOL='»'
 run_hooks
 assert_eq ' 7 »' "$(plain "$pr_zcalc")" 'PR_ZCALC_SYMBOL set after load is used'
 
+PR_ZCALC_SYMBOL='%'
+run_hooks
+assert_match '%' "$(plain "$pr_zcalc")" 'a literal % in the symbol is shown'
+assert_eq 0 "$(plain "$pr_zcalc" | grep -c '%{')" 'a literal % does not open a prompt escape'
+
 harness_finish

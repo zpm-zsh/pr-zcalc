@@ -12,7 +12,7 @@ fi
 typeset -g pr_zcalc=''
 
 _pr_zcalc() {
-  pr_zcalc=" %{${c[red]}%}%1v%{${c[reset]}%} %{${c[green]}%}${PR_ZCALC_SYMBOL}%{${c[reset]}%}"
+  pr_zcalc=" %{${c[red]}%}%1v%{${c[reset]}%} %{${c[green]}%}${PR_ZCALC_SYMBOL//\%/%%}%{${c[reset]}%}"
 }
 
 autoload -Uz add-zsh-hook
