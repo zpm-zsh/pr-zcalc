@@ -8,6 +8,14 @@ Plugin will create a global variable that can be displayed in prompts.
 ZCALCPROMPT='$pr_zcalc ...REST OF PROMPT'
 ```
 
+## Settings
+
+Set these before the prompt is drawn; they are read on every prompt.
+
+| Variable | Default | Description |
+|---|---|---|
+| `PR_ZCALC_SYMBOL` | `>` | Symbol after the history number |
+
 ## Prerequisites
 
 #### This plugin depends on [zsh-colors](https://github.com/zpm-zsh/colors).

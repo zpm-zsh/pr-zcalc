@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "plugin": "zpm-zsh/pr-zcalc",
+  "name": "zcalc",
+  "description": "Prompt shown inside the zcalc calculator: the history number and a symbol.",
+  "target": "ZCALCPROMPT",
+  "variable": "pr_zcalc",
+  "async": true,
+  "requires": {
+    "plugins": [
+      "zpm-zsh/colors"
+    ]
+  },
+  "settings": {
+    "PR_ZCALC_SYMBOL": {
+      "type": "string",
+      "default": ">",
+      "description": "Symbol after the history number."
+    }
+  },
+  "variants": [
+    {
+      "id": "default",
+      "description": "Calculator prompt with the history number.",
+      "sample": [
+        {
+          "text": " 1",
+          "style": [
+            "red"
+          ]
+        },
+        {
+          "text": " {PR_ZCALC_SYMBOL}",
+          "style": [
+            "green"
+          ]
+        }
+      ]
+    }
+  ]
+}
